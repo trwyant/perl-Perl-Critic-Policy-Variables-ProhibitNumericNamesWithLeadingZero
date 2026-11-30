@@ -7,7 +7,7 @@ use warnings;
 
 use Carp;
 
-our $VERSION = '0.003';
+our $VERSION = '0.003_01';
 
 sub new {
     my ( $class ) = @_;
@@ -141,7 +141,7 @@ sub provides {
     return ( provides => $provides );
 }
 
-sub release_status { 'stable' }
+sub release_status { 'testing' }
 
 sub requires {
     my ( undef, @args ) = @_;
