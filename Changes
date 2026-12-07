@@ -1,4 +1,6 @@
-0.003_01	2026-11-30	T. R. Wyant
+0.004		2026-12-07	T. R. Wyant
+    Update LICENSE-GPL to current Gnu GPL 1
+
     Updated required Perl version to 5.010001 to match Perl::Critic
 
 0.003		2026-06-12	T. R. Wyant
